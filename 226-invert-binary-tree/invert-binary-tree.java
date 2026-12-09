@@ -34,8 +34,7 @@ class Solution {
         return root;
     }
     public TreeNode invertTree(TreeNode root) {
-        TreeNode ptr = null;
-        ptr = InvertBST(root);
-        return ptr;
+        root = InvertBST(root);
+        return root;
     }
 }
