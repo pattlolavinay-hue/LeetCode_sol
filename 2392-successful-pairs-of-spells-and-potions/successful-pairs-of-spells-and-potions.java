@@ -14,7 +14,7 @@ class Solution {
                     h = md-1;
                 }
             }
-            arr[i] = m-h-1;
+            arr[i] = m-l;
         }
         return arr;
     }
